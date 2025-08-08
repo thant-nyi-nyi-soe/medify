@@ -1,0 +1,96 @@
+<?php
+
+/**
+ * The template for displaying the footer
+ *
+ * Contains the closing of the #content div and all content after.
+ *
+ *
+ *
+ * @package medify
+ */
+
+?>
+
+<div class="footer-wrapper">
+    <div class="footer-container">
+        <a class="back-to-top-button" href="#">
+            <img src="<?php bloginfo('template_directory'); ?>/assets/images/common/top-to-btn.png" />
+        </a>
+        <div class="footer-our-contacts">
+            <h3>Our Contacts</h3>
+            <div class="footer-contactinfo-container">
+                <a class="footer-contactinfo">
+                    <img src="<?php bloginfo('template_directory'); ?>/assets/images/common/location.png" />
+                    <p>27 Division St,New York,<br />NY 10002,USA</p>
+                </a>
+                <a class="footer-contactinfo">
+                    <img src="<?php bloginfo('template_directory'); ?>/assets/images/common/contact.png" />
+                    <p>Call Us 24/7<br />+8 (123) 456 789 12</p>
+                </a>
+                <a class="footer-contactinfo">
+                    <img src="<?php bloginfo('template_directory'); ?>/assets/images/common/clock.png" />
+                    <p>Mon-Fri:8.00 - 20.00<br />St -Sun:9.00 -16.00</p>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-open-hours">
+            <h3>Open Hours</h3>
+            <div class="footer-day-line">
+                <p class="footer-day-label">Monday</p>
+                <span class="grey-line"></span>
+                <p class="footer-open-time">8:00 - 21:00</p>
+            </div>
+            <div class="footer-day-line">
+                <p class="footer-day-label">Tuesday</p>
+                <span class="grey-line"></span>
+                <p class="footer-open-time">8:00 - 21:00</p>
+            </div>
+            <div class="footer-day-line">
+                <p class="footer-day-label">Wednesday</p>
+                <span class="grey-line"></span>
+                <p class="footer-open-time">8:00 - 21:00</p>
+            </div>
+            <div class="footer-day-line">
+                <p class="footer-day-label">Thursday</p>
+                <span class="grey-line"></span>
+                <p class="footer-open-time">8:00 - 21:00</p>
+            </div>
+            <div class="footer-day-line">
+                <p class="footer-day-label">Friday</p>
+                <span class="grey-line"></span>
+                <p class="footer-open-time">8:00 - 21:00</p>
+            </div>
+            <div class="footer-day-line">
+                <p class="footer-day-label">Saturday/Sunday</p>
+                <span class="grey-line"></span>
+                <p class="footer-open-time">8:00 - 18:00</p>
+            </div>
+        </div>
+        <iframe
+            class="footer-map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d477.9722935467036!2d138.85747869077056!3d36.302569217725114!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601e85a18100e555%3A0x85920277f097534a!2s3-ch%C5%8Dme-16-9%20Isobe%2C%20Annaka%2C%20Gunma%20379-0127%2C%20Japan!5e0!3m2!1sen!2smm!4v1753868844694!5m2!1sen!2smm"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</div>
+<p class="below-footer">Copyright @ 2024 Medify</p>
+
+
+
+<?php wp_footer(); ?>
+
+<!-- js -->
+<script src="<?php bloginfo('template_directory'); ?>/assets/js/jquery-3.7.1.min.js"></script>
+<script src="<?php bloginfo('template_directory'); ?>/assets/js/jquery.matchHeight.js"></script>
+<script src="<?php bloginfo('template_directory'); ?>/assets/slick/slick.min.js"></script>
+<script src="<?php bloginfo('template_directory'); ?>/assets/js/template-part.js"></script>
+<script src="<?php bloginfo('template_directory'); ?>/assets/js/common.js"></script>
+
+</body>
+
+</html>
